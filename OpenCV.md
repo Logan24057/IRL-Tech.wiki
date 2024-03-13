@@ -13,15 +13,14 @@ The top left camera is a live feed with no filters.
 The top right camera is a filtered feed, that shows the user exactly what is being used in the process of detecting circles; It is updated every half second 
 The bottom left camera is a filtered feed, that shows the user the results of detecting circles without any other filters; It is updated every half second 
 
-# Code Explanation: 
-OpenCV.js: This is a JavaScript binding for OpenCV, a library used for real-time computer vision. It allows you to use OpenCV functions in your web applications.
-Mat: This is a basic image container in OpenCV. It includes methods for creating an image, accessing pixel values, and more.
-VideoCapture: This is a class for video capturing from video files, image sequences or cameras.
-cv.cvtColor: This function is used to convert images from one color space to another. Here, it's used to convert the image to grayscale.
-cv.GaussianBlur: This function is used to blur an image using a Gaussian filter. It's used here to reduce image noise and reduce detail.
-cv.HoughCircles: This function is used to detect circles in an image. It uses the Hough Transform method to find circles.
-cv.circle: This function is used to draw a circle. It's used here to draw the detected circles on the image.
-cv.imshow: This function is used to display an image in a specified window. Here, it's used to display the processed video frames.
+
+| | Savings |
+| -------- | ------- |
+| OpenCV.js| This is a JavaScript binding for OpenCV, a library used for real-time computer vision. It allows you to use OpenCV functions in your web applications.|
+| Mat| $80     |
+| VideoCapture| $420    |
+| VideoCapture| $420    |
+| VideoCapture| $420    |
 
 # Code Walkthrough
 The code starts by initializing OpenCV.js Mat objects for video frames. These objects are used to hold the video frames that will be processed.
