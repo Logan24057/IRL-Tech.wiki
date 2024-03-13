@@ -14,7 +14,7 @@ The top right camera is a filtered feed, that shows the user exactly what is bei
 The bottom left camera is a filtered feed, that shows the user the results of detecting circles without any other filters; It is updated every half second 
 
 
-| | |
+| Snippet| Explanation |
 | -------- | ------- |
 | OpenCV.js| This is a JavaScript binding for OpenCV, a library used for real-time computer vision. It allows you to use OpenCV functions in your web applications.|
 | Mat| This is a basic image container in OpenCV. It includes methods for creating an image, accessing pixel values, and more.|
