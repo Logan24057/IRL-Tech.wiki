@@ -13,7 +13,7 @@ The top left camera is a live feed with no filters.
 The top right camera is a filtered feed, that shows the user exactly what is being used in the process of detecting circles; It is updated every half second 
 The bottom left camera is a filtered feed, that shows the user the results of detecting circles without any other filters; It is updated every half second 
 
-
+# Code Explanation:
 | Snippet| Explanation |
 | -------- | ------- |
 | OpenCV.js| This is a JavaScript binding for OpenCV, a library used for real-time computer vision. It allows you to use OpenCV functions in your web applications.|
