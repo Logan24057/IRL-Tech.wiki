@@ -36,5 +36,5 @@ The processed video frames are displayed using the cv.imshow function.
 The processVideo function is scheduled to run again after a delay, creating a loop that processes the video frames in real time.
 Finally, the processVideo function is started by scheduling it to run immediately.
 
-Further Resources: 
+# Further Resources: 
 https://docs.opencv.org/3.4/index.html
