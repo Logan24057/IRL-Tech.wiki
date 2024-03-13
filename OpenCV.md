@@ -25,18 +25,5 @@ The bottom left camera is a filtered feed, that shows the user the results of de
 | cv.circle| This function is used to draw a circle.|
 | cv.imshow| This function is used to display an image in a specified window.|
 
-# Code Walkthrough
-The code starts by initializing OpenCV.js Mat objects for video frames. These objects are used to hold the video frames that will be processed.
-A VideoCapture object is created to capture the video from the video element.
-A function named processVideo is defined. This function is the main video processing loop.
-Inside processVideo, the current video frame is read and copied to another Mat object.
-The copied frame is then converted to grayscale and a Gaussian blur is applied. This is done to reduce image noise and detail, which makes the subsequent circle detection more accurate.
-The cv.HoughCircles function is used to detect circles in the blurred frame.
-The detected circles are then drawn on the frame using the cv.circle function.
-The number of circles detected is displayed in the UI.
-The processed video frames are displayed using the cv.imshow function.
-The processVideo function is scheduled to run again after a delay, creating a loop that processes the video frames in real time.
-Finally, the processVideo function is started by scheduling it to run immediately.
-
 # Further Resources: 
 https://docs.opencv.org/3.4/index.html
