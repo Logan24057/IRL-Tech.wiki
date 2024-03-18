@@ -1,15 +1,15 @@
-# Purpose: 
+# Purpose
 The goal of using OpenCV is to ultimately identify pogs, what pog it is, and if a pog is flipped or not. This is ultimately for Poke Pucks, for its live games so that it can be streamed. 
 
-# Setup: 
+# Setup
 Download or fork all code within the OpenCV folder.
 
 Download node_modules with ‘npm i’.
 
 Run server with ‘node server.js’.
 
-# Operating Instructions: 
-The server will be on port 3000, use “http://localhost:3000/” to view the hosted server.
+# Operating Instructions
+The server will be on port 3000, use “ http://localhost:3000/ ” to view the hosted server.
 
 When on the server, you will be asked if you want to allow this page to use your camera. Select the desired camera, then click allow, within a few seconds, the cameras will start to display their feed.
 
@@ -19,7 +19,7 @@ The top right camera is a filtered feed, that shows the user exactly what is bei
 
 The bottom left camera is a filtered feed, that shows the user the results of detecting circles without any other filters; It is updated every half second.
 
-# Code Explanation:
+# Code Explanation
 | Snippet| Explanation |
 | -------- | ------- |
 | OpenCV.js| This is a JavaScript binding for OpenCV, a library used for real-time computer vision. It allows you to use OpenCV functions in your web applications.|
@@ -31,5 +31,5 @@ The bottom left camera is a filtered feed, that shows the user the results of de
 | cv.circle| This function is used to draw a circle.|
 | cv.imshow| This function is used to display an image in a specified window.|
 
-# Further Resources: 
+# Further Resources
 https://docs.opencv.org/3.4/index.html
