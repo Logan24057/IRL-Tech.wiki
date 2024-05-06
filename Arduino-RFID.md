@@ -8,6 +8,23 @@ Open the sketch 'ArduinoRFID.ino' in Arduino IDE
 
 # How to use
 To read the entire tag type in read  
+  
+To read specific records type:  
+r0/ to read the first record  
+r1/ to read the second record  
+r2/ to read the third record  
+r3/ to read the fourth record  
+  
+To write to a specific record type:  
+w0/messageToWrite to write to the first record  
+w1/messageToWrite to write to the second record  
+w2/messageToWrite to write to the third record  
+w3/messageToWrite to write to the fourth record  
+  
+To erase the tag type in erase
+
+
+
 
 
 
