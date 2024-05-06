@@ -25,6 +25,8 @@ w3/messageToWrite to write to the fourth record
   
 To erase the tag type in erase
 
+# Libraries  
+All the libraries can be found in the file explorer under documents then arduino once downloaded and installed
 
 
 
