@@ -2,13 +2,14 @@
 Will read and write to an nfc tag to store PokePucks data.
 
 # Setup 
-Download Arduino IDE at https://www.arduino.cc/en/software and select windows 10 or newer. (DO NOT USE VSCODE)  
+Download Arduino IDE at https://www.arduino.cc/en/software and select windows 10 or newer.
 Download or fork the IRL-Tech repository.  
 Open the file 'ArduinoRFID.ino' in Arduino IDE.
 
 # How to use  
 Arduino:  
 Take the Arduino and plug it into the usb port on your computer/laptop
+Open the Arduino IDE app.  
 After making changes to the code click sketch then upload, the Arduino has to be plugged in.  
   
 Commands:  
