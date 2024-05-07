@@ -33,7 +33,8 @@
 
     ##Interaction:
         The takeSnapshot() function allows users to capture snapshots from the webcam feed.
-        The webpage also includes an instruction box that can display different instructions based on user selections (placeholder functionality).
+        The webpage also includes an instruction box 
+        that can display different instructions based on user selections (placeholder functionality).
 
    ## Error Handling:
         Basic error handling is implemented, logging any errors that occur during webcam access.
