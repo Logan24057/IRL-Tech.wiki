@@ -25,10 +25,10 @@ r1/ to read the second record
 r2/ to read the third record  
 r3/ to read the fourth record    
     
-w0/messageToWrite to write to the first record  
-w1/messageToWrite to write to the second record  
-w2/messageToWrite to write to the third record  
-w3/messageToWrite to write to the fourth record  
+w0/(insert message) to write to the first record  
+w1/(insert message)  to write to the second record  
+w2/(insert message) to write to the third record  
+w3/(insert message) to write to the fourth record  
 
 erase to erase the tag  
 
