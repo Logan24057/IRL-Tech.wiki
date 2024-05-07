@@ -13,7 +13,7 @@ It includes links to Google Fonts for styling purposes.
         CSS is used to style the elements on the webpage, defining colors, fonts,
         layouts, and other visual properties.
 
-   ## JavaScript Functions:
+   # JavaScript Functions:
          takeSnapshot(): Captures a snapshot from the webcam feed and displays it on a canvas.  
          It also attempts to count circles in the snapshot (placeholder function).
          onOpenCvReady(): Called when OpenCV.js is loaded and ready. It initializes the webcam,
