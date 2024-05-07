@@ -5,8 +5,8 @@
 
 # OpenCV website info
    ## HTML Structure:
- The webpage is structured using HTML,
-        containing various elements like headings, buttons, canvases, and containers.
+The webpage is structured using HTML,
+containing various elements like headings, buttons, canvases, and containers.
 It includes links to Google Fonts for styling purposes.
 
   ##  CSS Styling:
