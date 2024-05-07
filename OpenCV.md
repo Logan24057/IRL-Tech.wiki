@@ -32,9 +32,9 @@ The bottom left camera is a filtered feed, that shows the user the results of de
 | cv.imshow| This function is used to display an image in a specified window.|
 
 # OpenCV Library Info
-| OpenCV can't run imported libraries due to an error. | 	
+ OpenCV can't run imported libraries due to an error.  	
 
-| the OpenCV library can be found in the script folders in OpenCV  | 	
+ the OpenCV library can be found in the script folders in OpenCV   	
 
 
 # Further Resources
