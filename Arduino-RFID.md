@@ -15,7 +15,9 @@ After making changes to the code, in the top left click sketch then upload. Make
 To restart the Arduino press the button on top of the Arduino.  
   
 Commands:  
-To type in commands in the top right click the serial monitor, if it is says the Arduino is not connected make sure the correct board is selected. If it still says the Arduino is not connected restart the Arduino.
+To type in commands in the top right click the serial monitor, if it is says the Arduino is not connected make sure the correct board is selected. If it still says the Arduino is not connected restart the Arduino.  
+Once the serial monitor is up on the top right corner of the serial monitor select the baud rate and choose 115200.  
+  
 read to read the entire tag  
   
 r0/ to read the first record  
@@ -33,6 +35,7 @@ erase to erase the tag
 # Libraries  
 All the libraries can be found in the file explorer under documents then arduino once downloaded and installed.  
 Libraries that need to be installed are NDEF_MFRC522, and Adafruit PN532.
+If this does not work copy the libraries from the needed libraries folder and paste them into the library folder under the Adruino folder in documents.
 
 
 
