@@ -8,9 +8,9 @@ Open the file 'ArduinoRFID.ino' in Arduino IDE.
 
 # How to use  
 Arduino:  
-Take the Arduino and plug it into the usb port on your computer/laptop
+Take the Arduino and plug it into the usb port on your computer/laptop.
 Open the Arduino IDE app.  
-After making changes to the code click sketch then upload, the Arduino has to be plugged in.  
+After making changes to the code, in the top left click sketch then upload. Make sure the Arduino is plugged in. 
   
 Commands:  
   
