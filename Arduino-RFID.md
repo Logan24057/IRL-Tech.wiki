@@ -32,7 +32,7 @@ erase to erase the tag
 
 # Libraries  
 All the libraries can be found in the file explorer under documents then arduino once downloaded and installed.  
-Libraries that need to be installed are MFRC522, and Adafruit PN532.
+Libraries that need to be installed are NDEF_MFRC522, and Adafruit PN532.
 
 
 
