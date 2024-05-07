@@ -1,6 +1,6 @@
 
 
-# **thhe current website is useing outdated code so it will have to be fixed for it to be used**
+# **the current website is useing outdated code so it will have to be fixed for it to be used**
 
 
 # OpenCV website info
