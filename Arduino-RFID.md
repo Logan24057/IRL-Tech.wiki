@@ -10,10 +10,12 @@ Open the file 'ArduinoRFID.ino' in Arduino IDE.
 Arduino:  
 Take the Arduino and plug it into the usb port on your computer/laptop.
 Open the Arduino IDE app.  
-After making changes to the code, in the top left click sketch then upload. Make sure the Arduino is plugged in. 
+In the top left where it says select board, choose the one that says com4.
+After making changes to the code, in the top left click sketch then upload. Make sure the Arduino is plugged in.   
+To restart the Arduino press the button on top of the Arduino.  
   
 Commands:  
-  
+To type in commands in the top right click the serial monitor, if it is says the Arduino is not connected make sure the correct board is selected. If it still says the Arduino is not connected restart the Arduino.
 read to read the entire tag  
   
 r0/ to read the first record  
