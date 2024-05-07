@@ -36,7 +36,7 @@ The processing(video) function continuously processes video frames from the webc
 It applies transformations, detects circles using the Hough Circle Transform,
 draws them on the frame, and displays the processed frames.
 
-    ## Interaction:
+ ## Interaction:
 The takeSnapshot() function allows users to capture snapshots from the webcam feed.
 The webpage also includes an instruction box 
 that can display different instructions based on user selections (placeholder functionality).
