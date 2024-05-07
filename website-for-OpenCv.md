@@ -1,3 +1,8 @@
+
+
+# **thhe current website is useing outdated code so it will have to be fixed for it to be used**
+
+
 # OpenCV website info
    ## HTML Structure:
         The webpage is structured using HTML,
