@@ -10,6 +10,7 @@ Open the file 'ArduinoRFID.ino' in Arduino IDE.
 Arduino:  
 Take the Arduino and plug it into the usb port on your computer/laptop
 After making changes to the code click sketch then upload, the Arduino has to be plugged in.  
+  
 Commands:  
   
 read to read the entire tag  
