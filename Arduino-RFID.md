@@ -16,7 +16,7 @@ To restart the Arduino press the button on top of the Arduino.
   
 Commands:  
 To type in commands in the top right click the serial monitor, if it is says the Arduino is not connected make sure the correct board is selected. If it still says the Arduino is not connected restart the Arduino.  
-Once the serial monitor is up on the top right corner of the serial monitor select the baud rate and choose 115200. The baudrate will also be defined near the top of the code.    
+Once the serial monitor is up on the top right corner of the serial monitor select the baud rate and choose 115200. The baud rate will also be defined near the top of the code.    
   
 read to read the entire tag  
   
