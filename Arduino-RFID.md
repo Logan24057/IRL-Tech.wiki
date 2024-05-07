@@ -1,10 +1,10 @@
 # Purpose  
-Will read and write to an nfc tag to store PokePucks data
+Will read and write to an nfc tag to store PokePucks data.
 
 # Setup 
-Download Arduino IDE at https://www.arduino.cc/en/software  
-Download or fork repository  
-Open the sketch 'ArduinoRFID.ino' in Arduino IDE  
+Download Arduino IDE at https://www.arduino.cc/en/software and select windows 10 or newer.
+Download or fork the IRL-Tech repository.  
+Open the sketch 'ArduinoRFID.ino' in Arduino IDE.  
 
 # How to use
 To read the entire tag type in read  
@@ -26,7 +26,7 @@ w3/messageToWrite to write to the fourth record
 To erase the tag type in erase
 
 # Libraries  
-All the libraries can be found in the file explorer under documents then arduino once downloaded and installed  
+All the libraries can be found in the file explorer under documents then arduino once downloaded and installed.  
 Libraries that need to be installed are MFRC522, and Adafruit PN532.
 
 
