@@ -10,6 +10,7 @@ Open the sketch 'ArduinoRFID.ino' in Arduino IDE.
 
 
 Commands:  
+  
 read to read the entire tag  
   
 r0/ to read the first record  
