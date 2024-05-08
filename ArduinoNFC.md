@@ -8,7 +8,7 @@ assuming you followed Arduino RFID you arduino should already be set up.
 
 Open VS Code
 
-go to the top left and click file. in the dropdown click open folder and find the folder ArduinoNFC is located
+go to the top left and click file. in the dropdown click open folder and find the folder ArduinoNFC is located and open app.js
 
 at the top right of VSCode there are three squares that have lines through them. hover your cursor over the middle and click it.
 
