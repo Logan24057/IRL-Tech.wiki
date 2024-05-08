@@ -2,7 +2,7 @@
 
 ArduinoNFC is a node.js http server meant to handle the inputs and requests of an HTML page and pass them to a physical Arduino which communicate with an NFC
 
-#Setup
+# Setup
 
 assuming you followed Arduino RFID you arduino should already be set up.
 
@@ -16,7 +16,7 @@ In the new terminal at the top bar check your in the terminal section.
 
 type "node app.js" into the terminal
 
-#UI
+# UI
 
 Go to google or any search engine and type "127.0.0.1:5500" and you'll be taken to the UI
 
