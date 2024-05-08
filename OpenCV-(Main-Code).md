@@ -9,6 +9,8 @@ Open VSCode
 
 Download node_modules with ‘npm i’.
 
+An error will be listed however this will not cause issues later
+
 Run server with ‘node server.js’.
 
 # Operating Instructions
