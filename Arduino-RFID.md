@@ -6,6 +6,11 @@ Download Arduino IDE at https://www.arduino.cc/en/software and select windows 10
 Download or fork the IRL-Tech repository.  
 Open the file 'ArduinoRFID.ino' in Arduino IDE.
 
+# Libraries  
+All the libraries can be found in the file explorer under documents then arduino once downloaded and installed.  
+Libraries that need to be installed are NDEF_MFRC522, and Adafruit PN532.
+If this does not work copy the libraries from the needed libraries folder and paste them into the library folder under the Adruino folder in documents.
+
 # How to use  
 Arduino:  
 Take the Arduino and plug it into the usb port on your computer/laptop.
@@ -31,11 +36,6 @@ w2/(insert message) to write to the third record
 w3/(insert message) to write to the fourth record  
 
 erase to erase the tag  
-
-# Libraries  
-All the libraries can be found in the file explorer under documents then arduino once downloaded and installed.  
-Libraries that need to be installed are NDEF_MFRC522, and Adafruit PN532.
-If this does not work copy the libraries from the needed libraries folder and paste them into the library folder under the Adruino folder in documents.
 
 
 
